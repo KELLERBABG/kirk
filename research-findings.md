@@ -46,6 +46,10 @@ Compiled from 5 research agents covering **Charlie Kirk**, **Erika Kirk**, **Tur
   * **Findings:** TPUSA's AmericaFest under Erika Kirk became the site of an open right-wing clash over Israel and foreign policy, with Ben Shapiro attacking Tucker Carlson, Steve Bannon, and Megyn Kelly over conspiracism and platforming Nick Fuentes.
   * **Sources:** *CBS News*, *CNN*, *The Times of Israel*, *The Jerusalem Post*, *Jewish Insider*, *Middle East Eye*.
 
+* **September 2025 — Netanyahu Video Denial & Official Assassination Investigation**
+  * **Findings:** Following Charlie Kirk's September 10, 2025 assassination at Utah Valley University, fringe commentators floated baseless rumors linking Israel/Mossad to the killing. Israeli PM Benjamin Netanyahu posted a video on X calling the claims a *"monstrous big lie"* (*"insane"* and *"outrageous"*), reading from Kirk's pro-Israel letter and suggesting the rumors were pushed *"perhaps with Qatari funding."* Law enforcement arrested and charged **Tyler James Robinson** (22, of Washington, Utah) with aggravated murder; investigators found no connection between Israel and the shooting.
+  * **Sources:** *The Times of Israel*, *The Jerusalem Post*, *Jewish Louisville*, *Wikipedia* ("Charlie Kirk").
+
 ---
 
 ## 3. Erika Kirk
