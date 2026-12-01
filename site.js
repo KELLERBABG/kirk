@@ -13,7 +13,7 @@
   "use strict";
 
   var SITE = {
-    title: "The CharlieKirkDay Chronicle",
+    title: "The Turning Point Record",
     subtitle: "An independent public-record archive of Charlie Kirk, Erika Kirk &amp; Turning Point USA",
     nav: [
       { href: "/",         label: "Homepage" },
@@ -26,7 +26,7 @@
 
   var FOOTER =
     '<footer class="paper-footer">' +
-      "<span>THE CHARLIEKIRKDAY CHRONICLE</span>" +
+      "<span>The Turning Point Record</span>" +
       "<span>INDEPENDENT PUBLIC-RECORD ARCHIVE \u00B7 CLAIMS GRADED A\u2013D</span>" +
     "</footer>";
 
